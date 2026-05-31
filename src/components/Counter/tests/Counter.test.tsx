@@ -5,11 +5,11 @@ import Counter from "../Counter";
 
 const renderCounterWithProvider = (numberOfItems: number) => {
     render(
-        <CounterContext.Provider
+        <CounterContext
             value={{ state: { count: numberOfItems }, dispatch: () => null }}
         >
             <Counter />
-        </CounterContext.Provider>,
+        </CounterContext>,
     );
 };
 

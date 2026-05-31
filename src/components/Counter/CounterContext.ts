@@ -60,7 +60,7 @@ const initialCounterState = {
 const CounterContext = React.createContext<ContextProps>({} as ContextProps);
 
 const useCounterContext = () => {
-    const context = React.useContext(CounterContext);
+    const context = React.use(CounterContext);
     if (!context) {
         throw new Error(
             "useCounterContext must be used within a CounterContextProvider",

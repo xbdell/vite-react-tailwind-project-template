@@ -14,9 +14,9 @@ const CounterContextProvider: React.FC<{ children: React.ReactNode }> = ({
     );
 
     return (
-        <CounterContext.Provider value={{ state, dispatch }}>
+        <CounterContext value={{ state, dispatch }}>
             {children}
-        </CounterContext.Provider>
+        </CounterContext>
     );
 };
 

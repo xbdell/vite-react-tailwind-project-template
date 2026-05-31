@@ -10,11 +10,11 @@ const dispatchMock = vi.fn();
 
 const renderButtonsWithProvider = () => {
     render(
-        <CounterContext.Provider
+        <CounterContext
             value={{ state: { count: 1 }, dispatch: dispatchMock }}
         >
             <AdjustCountButtons />
-        </CounterContext.Provider>,
+        </CounterContext>,
     );
 };
 

@@ -2,11 +2,11 @@ import { vi, describe, it } from "vitest";
 import { render, screen } from "@testing-library/react";
 
 import CounterContextProvider from "../CounterContextProvider";
-import { useContext } from "react";
+import { use } from "react";
 import { CounterContext } from "../CounterContext";
 
 const MockChild = () => {
-    const { state } = useContext(CounterContext);
+    const { state } = use(CounterContext);
     return (
         <>
             <div data-testid={`test-item-${state.count}`}>{state.count}</div>
