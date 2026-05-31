@@ -8,7 +8,7 @@ import {
 } from "../CounterContext";
 
 vi.mock("react", () => {
-    return { default: { createContext: vi.fn(), useContext: () => undefined } };
+    return { default: { createContext: vi.fn(), use: () => null } };
 });
 
 describe("useCounterContext", () => {

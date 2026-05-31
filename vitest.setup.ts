@@ -12,7 +12,6 @@ expect.extend(matchers);
  * https://github.com/microsoft/TypeScript/issues/30139
  */
 declare global {
-    // eslint-disable-next-line no-var
     var jest: typeof vi;
 }
 
